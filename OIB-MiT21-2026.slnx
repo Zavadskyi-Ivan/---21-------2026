@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Lab1/">
+    <Project Path="../Lab1-OIB-1task/Lab1-OIB-1task.csproj" Id="d88adb3a-26b9-4e8c-866d-160148554932" />
+    <Project Path="OIB-MiT21-2026.csproj" />
+  </Folder>
+  <Folder Name="/Lab2/">
+    <Project Path="../Lab2-OIB/Lab2-OIB.csproj" Id="67e0d2aa-6724-4ea6-a780-36f442d3d5c7" />
+    <Project Path="../Lab2-task1/Lab2-task1.csproj" Id="49172767-c4a0-466a-8c65-d02dc5ab5a8f" />
+  </Folder>
+</Solution>
