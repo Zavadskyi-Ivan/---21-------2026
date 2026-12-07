@@ -1,20 +1,20 @@
 <Solution>
   <Folder Name="/Lab1/">
-    <Project Path="../Lab1-OIB-1task/Lab1-OIB-1task.csproj" Id="d88adb3a-26b9-4e8c-866d-160148554932" />
-    <Project Path="../Lab5-OIB/Lab5-OIB.csproj" Id="c3ec4064-3f12-4998-b60c-f7c4c03d3f12" />
-    <Project Path="../LAB6-OIB-/LAB6-OIB-.csproj" Id="48bdc2ca-c291-41e4-872a-f2c726499664" />
+    <Project Path="Lab1-OIB-1task/Lab1-OIB-1task.csproj" Id="d88adb3a-26b9-4e8c-866d-160148554932" />
+    <Project Path="Lab5-OIB/Lab5-OIB.csproj" Id="c3ec4064-3f12-4998-b60c-f7c4c03d3f12" />
+    <Project Path="LAB6-OIB-/LAB6-OIB-.csproj" Id="48bdc2ca-c291-41e4-872a-f2c726499664" />
     <Project Path="OIB-MiT21-2026.csproj" />
   </Folder>
   <Folder Name="/Lab2/">
-    <Project Path="../Lab2-OIB/Lab2-OIB.csproj" Id="67e0d2aa-6724-4ea6-a780-36f442d3d5c7" />
-    <Project Path="../Lab2-task1/Lab2-task1.csproj" Id="49172767-c4a0-466a-8c65-d02dc5ab5a8f" />
+    <Project Path="Lab2-OIB/Lab2-OIB.csproj" Id="67e0d2aa-6724-4ea6-a780-36f442d3d5c7" />
+    <Project Path="Lab2-task1/Lab2-task1.csproj" Id="49172767-c4a0-466a-8c65-d02dc5ab5a8f" />
   </Folder>
   <Folder Name="/Lab3/">
-    <Project Path="../Lab3-task1/Lab3-task1.csproj" Id="11397073-ad1a-47f8-8671-f0954ff157a9" />
+    <Project Path="Lab3-task1/Lab3-task1.csproj" Id="11397073-ad1a-47f8-8671-f0954ff157a9" />
   </Folder>
   <Folder Name="/Lab4/">
-    <Project Path="../Lab4-task1/Lab4-task1.csproj" Id="24adc96e-3f36-4d65-a873-0f5a549c1afb" />
+    <Project Path="Lab4-task1/Lab4-task1.csproj" Id="24adc96e-3f36-4d65-a873-0f5a549c1afb" />
   </Folder>
-  <Project Path="../Lab7-OIB/Lab7-OIB.csproj" Id="faa43494-05f6-4b57-b915-e831a814dbd2" />
-  <Project Path="../Lab8-OIB/Lab8-OIB.csproj" Id="073cbad7-aa3e-4da3-8c93-c27d6e22fca2" />
+  <Project Path="Lab7-OIB/Lab7-OIB.csproj" Id="faa43494-05f6-4b57-b915-e831a814dbd2" />
+  <Project Path="Lab8-OIB/Lab8-OIB.csproj" Id="073cbad7-aa3e-4da3-8c93-c27d6e22fca2" />
 </Solution>
